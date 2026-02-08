@@ -123,4 +123,9 @@
   body {
     @apply bg-background text-foreground;
   }
+  /* container 중앙 정렬 설정 */
+  .container {
+    margin-left: auto;
+    margin-right: auto;
+  }
 }

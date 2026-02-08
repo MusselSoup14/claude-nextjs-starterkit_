@@ -4,12 +4,12 @@ import { ArrowRight } from 'lucide-react'
 
 export function Hero() {
   return (
-    <section className="relative min-h-[calc(100vh-4rem)] flex items-center justify-center overflow-hidden bg-background">
+    <section className="relative h-[calc(100vh-4rem)] flex items-center justify-center overflow-hidden bg-background">
       {/* 배경 그라디언트 효과 */}
       <div className="absolute inset-0 -z-10 bg-gradient-to-br from-blue-50 via-transparent to-purple-50 dark:from-blue-950/20 dark:to-purple-950/20" />
       <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_50%_50%,rgba(59,130,246,0.1),rgba(139,92,246,0.1))] dark:bg-[radial-gradient(circle_at_50%_50%,rgba(59,130,246,0.05),rgba(139,92,246,0.05))]" />
 
-      <div className="container px-4 md:px-6 py-12 md:py-24 text-center space-y-8">
+      <div className="container px-4 md:px-6 text-center space-y-8">
         {/* 메인 헤드라인 */}
         <div className="space-y-4">
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tighter">

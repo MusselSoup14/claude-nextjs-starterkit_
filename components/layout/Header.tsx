@@ -12,6 +12,7 @@ import type { NavItem } from '@/types'
 const navItems: NavItem[] = [
   { label: '홈', href: '/' },
   { label: '소개', href: '/about' },
+  { label: '예제', href: '/examples' },
   { label: '연락처', href: '/contact' },
 ]
 
@@ -20,7 +21,15 @@ export function Header() {
   const pathname = usePathname()
 
   const isActive = (href: string) => {
-    return pathname === href
+    // 정확한 경로 매칭
+    if (pathname === href) return true
+
+    // /examples 경로의 하위 페이지도 활성화
+    if (href === '/examples' && pathname.startsWith('/examples')) {
+      return true
+    }
+
+    return false
   }
 
   return (
