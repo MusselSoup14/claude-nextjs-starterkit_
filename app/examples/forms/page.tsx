@@ -351,7 +351,7 @@ export function LoginForm() {
 
 export default function FormsPage() {
   return (
-    <main className="min-h-screen">
+    <>
       {/* 헤더 섹션 */}
       <section className="py-12 md:py-16 border-b border-border/40">
         <div className="container px-4 md:px-6">
@@ -455,6 +455,6 @@ export default function FormsPage() {
           </div>
         </div>
       </section>
-    </main>
+    </>
   )
 }

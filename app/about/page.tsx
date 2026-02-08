@@ -1,6 +1,4 @@
 import { Metadata } from 'next'
-import { Header } from '@/components/layout/Header'
-import { Footer } from '@/components/layout/Footer'
 import { Card, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 
 export const metadata: Metadata = {
@@ -30,9 +28,7 @@ const highlights = [
 export default function About() {
   return (
     <>
-      <Header />
-      <main className="flex flex-col">
-        {/* 페이지 헤더 */}
+      {/* 페이지 헤더 */}
         <section className="py-12 md:py-24 border-b border-border/40">
           <div className="container px-4 md:px-6 space-y-6">
             <h1 className="text-4xl md:text-6xl font-bold tracking-tighter">
@@ -113,8 +109,6 @@ export default function About() {
             </div>
           </div>
         </section>
-      </main>
-      <Footer />
     </>
   )
 }

@@ -20,7 +20,7 @@ const examples = [
 
 export default function ExamplesPage() {
   return (
-    <main className="min-h-screen">
+    <>
       {/* Hero 섹션 */}
       <section className="py-16 md:py-24 bg-gradient-to-b from-background to-background/80">
         <div className="container px-4 md:px-6">
@@ -82,6 +82,6 @@ export default function ExamplesPage() {
           </div>
         </div>
       </section>
-    </main>
+    </>
   )
 }

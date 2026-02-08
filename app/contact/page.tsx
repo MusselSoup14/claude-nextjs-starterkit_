@@ -1,6 +1,4 @@
 import { Metadata } from 'next'
-import { Header } from '@/components/layout/Header'
-import { Footer } from '@/components/layout/Footer'
 import { Card, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
 import { Button } from '@/components/ui/button'
@@ -14,9 +12,7 @@ export const metadata: Metadata = {
 export default function Contact() {
   return (
     <>
-      <Header />
-      <main className="flex flex-col">
-        {/* 페이지 헤더 */}
+      {/* 페이지 헤더 */}
         <section className="py-12 md:py-24 border-b border-border/40">
           <div className="container px-4 md:px-6 space-y-6">
             <h1 className="text-4xl md:text-6xl font-bold tracking-tighter">
@@ -177,8 +173,6 @@ export default function Contact() {
             </div>
           </div>
         </section>
-      </main>
-      <Footer />
     </>
   )
 }
